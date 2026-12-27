@@ -1,5 +1,6 @@
 <?php
 
+require 'auth_check.php';
 require_once "connect.php";
 
 $message = "";
@@ -100,6 +101,7 @@ if (isset($_GET["id"]) && ctype_digit($_GET["id"])) {
 <body>
 
     <h1>Edit a Course</h1>
+    <a href="logout.php">Logout</a>
 
     <p><?php echo htmlspecialchars($message); ?></p>
 

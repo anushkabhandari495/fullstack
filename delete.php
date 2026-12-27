@@ -1,5 +1,6 @@
 <?php
 
+require 'auth_check.php';
 require_once "connect.php";
 
 $message = "";
@@ -60,6 +61,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <body>
 
     <h1>Delete Course</h1>
+    <a href="logout.php">Logout</a>
 
     <p>Are you sure you want to delete this course?</p>
 
